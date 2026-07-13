@@ -1,4 +1,4 @@
-# tea_factory_managemenet_system
+# tea_factory_management_system
 web based Tea Factory Management System using PHP,MySQL,and Bootsrap
 # Tea Factory Management System
 
